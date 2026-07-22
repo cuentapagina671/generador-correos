@@ -1,0 +1,84 @@
+.diseno-dos-columnas {
+  width: 100%;
+  max-width: 1500px;
+  margin: 16px auto 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: minmax(380px, 480px) 1fr;
+  gap: 28px;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+.panel-config {
+  margin-top: 0;
+}
+
+.panel-resultados {
+  margin-top: 0;
+  position: sticky;
+  top: 24px;
+}
+
+.panel-resultados h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.resultados-vacio {
+  color: #6b5f3e;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.campo-telefono {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .diseno-dos-columnas {
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+    gap: 20px;
+  }
+
+  .panel-resultados {
+    position: static;
+  }
+}
+
+@media (max-width: 480px) {
+  .diseno-dos-columnas {
+    padding: 0 10px;
+  }
+
+  .panel {
+    padding: 20px 16px;
+  }
+}
+
+.campo-inline {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: nowrap;
+}
+
+.campo-inline > label {
+  margin-bottom: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.campo-inline .numero-correos {
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.campo-inline .estructura-correo {
+  flex-wrap: nowrap;
+}
+
+.campo-inline .opciones-genero {
+  flex-shrink: 0;
+}

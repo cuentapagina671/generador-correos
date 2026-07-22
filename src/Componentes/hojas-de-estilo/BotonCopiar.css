@@ -1,0 +1,16 @@
+.boton-copiar {
+  background-color: transparent;
+  border: 1px solid #16332b;
+  border-radius: 6px;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #16332b;
+  transition: background-color 0.15s;
+}
+
+.boton-copiar:hover {
+  background-color: rgba(22, 51, 43, 0.08);
+}

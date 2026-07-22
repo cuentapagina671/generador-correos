@@ -1,0 +1,47 @@
+.grid-telefonos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.grid-telefonos::-webkit-scrollbar {
+  width: 8px;
+}
+
+.grid-telefonos::-webkit-scrollbar-thumb {
+  background-color: #c9a86a;
+  border-radius: 4px;
+}
+
+.grid-telefonos::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+.opcion-telefono {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #fffdf7;
+  border: 1px solid #c9a86a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.opcion-telefono:has(input:checked) {
+  background-color: #e8b84b;
+  border-color: #e8b84b;
+  color: #16332b;
+}
+
+.opcion-telefono input {
+  accent-color: #16332b;
+  margin: 0;
+}

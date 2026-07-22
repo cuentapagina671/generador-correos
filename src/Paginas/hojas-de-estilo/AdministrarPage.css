@@ -1,0 +1,143 @@
+.fila-agregar {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.campo-agregar {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.campo-agregar label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.campo-agregar input[type="text"] {
+  width: 100%;
+}
+
+.campo-agregar > button {
+  background-color: #16332b;
+  color: #e8b84b;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+.boton-toggle-lista {
+  width: 100%;
+  background-color: #fffdf7;
+  border: 1px solid #c9a86a;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #16332b;
+  margin-bottom: 24px;
+}
+
+.listas-datos {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.lista-columna {
+  flex: 1;
+  min-width: 260px;
+  background-color: #fffdf7;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.lista-columna h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.lista-columna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-columna li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(22, 51, 43, 0.1);
+}
+
+.lista-columna li button {
+  background-color: #8c2f1e;
+  color: #fffdf7;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.fila-etiqueta-genero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.fila-nombre-genero input[type="text"] {
+  flex: 1;
+  min-width: 140px;
+}
+
+.opciones-genero-compacto {
+  flex-shrink: 0;
+}
+
+.fila-filtro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.fila-filtro label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.fila-filtro select {
+  background-color: #fffdf7;
+  border: 1px solid #c9a86a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.boton-atras {
+  position: absolute;
+  left: 20px;
+  top: 24px;
+}
+
+.fila-etiqueta-genero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-height: 40px;
+  margin-bottom: 8px;
+}

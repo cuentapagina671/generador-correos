@@ -1,0 +1,31 @@
+.opciones-genero {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.opciones-genero label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #fffdf7;
+  border: 1px solid #c9a86a;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.opciones-genero label:has(input:checked) {
+  background-color: #e8b84b;
+  border-color: #e8b84b;
+  color: #16332b;
+}
+
+.opciones-genero input {
+  display: none;
+}

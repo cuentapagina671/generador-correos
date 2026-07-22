@@ -1,0 +1,22 @@
+.estructura-correo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.estructura-correo input[type="number"] {
+  width: 55px;
+  flex-shrink: 0;
+}
+
+.estructura-correo span {
+  font-weight: 600;
+  color: #16332b;
+  flex-shrink: 0;
+}
+
+.estructura-correo select {
+  width: 150px;
+  flex-shrink: 0;
+}
