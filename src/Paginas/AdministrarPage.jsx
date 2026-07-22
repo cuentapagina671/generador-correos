@@ -100,7 +100,7 @@ function AdministrarPage() {
         </div>
       </header>
 
-      <main className="panel">
+      <main className="panel panel-administrar">
         <div className="fila-agregar">
           <div className="campo-agregar">
             <div className="fila-etiqueta-genero">

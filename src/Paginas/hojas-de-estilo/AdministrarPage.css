@@ -1,3 +1,9 @@
+.panel-administrar {
+  margin: 16px auto 0 auto;
+  max-width: 1100px;
+  width: calc(100% - 48px);
+}
+
 .fila-agregar {
   display: flex;
   gap: 24px;
