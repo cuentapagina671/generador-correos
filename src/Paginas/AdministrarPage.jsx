@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "../supabaseClient";
 import "./hojas-de-estilo/AdministrarPage.css";
-import "../App.css";
+import "../app.css";
 
 function AdministrarPage() {
   const [nuevoNombre, setNuevoNombre] = useState("");
