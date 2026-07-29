@@ -1,6 +1,6 @@
 import "./hojas-de-estilo/EstructuraCorreo.css";
 
-const DOMINIOS = ["hotmail.com", "gmail.com", "outlook.com", "yahoo.com"];
+const DOMINIOS = ["hotmail.com", "outlook.com", "outlook.es", "gmail.com"];
 
 function EstructuraCorreo({
   rangoMin,
