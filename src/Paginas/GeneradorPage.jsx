@@ -56,11 +56,20 @@ function GeneradorPage() {
       const estadoElegido = elegirAleatorio(
         ESTADOS.filter((e) => telefonoSeleccion.includes(e.label)),
       );
-      codigoArea = estadoElegido.codigo;
+    codigoArea = estadoElegido.codigo;
     }
 
-    const resto = Math.floor(1000000 + Math.random() * 9000000);
-    return `${codigoArea}${resto}`;
+    let central;
+    do {
+      const n = 2 + Math.floor(Math.random() * 8); // 2 a 9
+      const xx = String(Math.floor(Math.random() * 100)).padStart(2, "0");
+      central = `${n}${xx}`;
+    } while (central.endsWith("11") || central === "555");
+  
+    // Últimos 4 dígitos: 0000 a 9999 (con ceros a la izquierda)
+    const linea = String(Math.floor(Math.random() * 10000)).padStart(4, "0");
+  
+    return `${codigoArea}${central}${linea}`;
   }
 
   function generarCorreos() {
